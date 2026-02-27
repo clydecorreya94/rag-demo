@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+requests
+qdrant-client==1.7.3

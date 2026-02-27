@@ -1,0 +1,4 @@
+This AI server is running on Ubuntu Server.
+It uses Ollama to run local LLMs.
+Qdrant is used as a vector database.
+The system is designed for RAG-based applications.
